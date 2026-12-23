@@ -1,0 +1,17 @@
+{
+  "note": "Colours are sRGB hex. Intensities are linear. Read by hologram-material.mjs and blender_hologram.py.",
+  "presets": {
+    "product-cyan": {
+      "color": "#1fb8ff", "rimColor": "#a8ecff", "base": 0.06, "rim": 1.6, "rimPower": 2.5,
+      "scanDepth": 0.35, "bandGain": 0.5, "occlusion": 0.0
+    },
+    "schematic-amber": {
+      "color": "#ff9a1f", "rimColor": "#ffe0a3", "base": 0.04, "rim": 1.2, "rimPower": 3.0,
+      "scanDepth": 0.2, "bandGain": 0.25, "occlusion": 0.0
+    },
+    "bright-plate": {
+      "color": "#0a5fc4", "rimColor": "#1f8fff", "base": 0.3, "rim": 0.9, "rimPower": 2.0,
+      "scanDepth": 0.35, "bandGain": 0.3, "occlusion": 0.9
+    }
+  }
+}

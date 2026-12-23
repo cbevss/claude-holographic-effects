@@ -1,0 +1,11 @@
+{
+  "title": "ORRA ONE",
+  "titleSize": 0.12,
+  "labelSize": 0.072,
+  "rows": [
+    {"label": "Battery", "value": 0.86, "scale": 100, "unit": " %"},
+    {"label": "Signal", "value": 0.62, "scale": 100, "unit": " %"},
+    {"label": "Range", "value": 0.45, "scale": 40, "unit": " m"},
+    {"label": "Drivers", "value": 0.75, "scale": 4, "unit": ""}
+  ]
+}
